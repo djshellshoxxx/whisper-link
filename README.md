@@ -1,5 +1,11 @@
 # whisper-link
 
+<!-- CDL brand -->
+<a href="https://djshellshoxxx.github.io/circuitdriftlabs/"><img src="cdl-mark.svg" alt="Circuit Drift Labs" width="48" height="48"></a>
+
+[Circuit Drift Labs](https://djshellshoxxx.github.io/circuitdriftlabs/) · [All projects](https://djshellshoxxx.github.io/circuitdriftlabs/#projects) · [Branding guide](CDL_BRANDING.md)
+<!-- /CDL brand -->
+
 Temporary, end-to-end encrypted chat for **two people**. It runs entirely in the browser and is hosted on GitHub Pages. There is no server, no account, and nothing is stored.
 
 ## How to use it
