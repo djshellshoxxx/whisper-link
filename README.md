@@ -25,7 +25,7 @@ Temporary, end-to-end encrypted chat for **two people**. It runs entirely in the
 - **Hardening:**
   - Strict Content-Security-Policy (no inline scripts, no third-party loads), and messages are only ever written with `textContent`.
   - The page refuses to run inside another page (clickjacking) and drops any link to the page that opened it.
-  - Codes are size-limited and checked. Codes that ask for audio/video are rejected. The other side's network addresses are filtered (no loopback, link-local, multicast, TCP, hostnames, or low ports) and capped at 12, and an unsafe data-channel configuration is refused.
+  - Codes are size-limited and checked. Codes that ask for audio/video are rejected. The other side's network addresses are filtered (no loopback, link-local, multicast, TCP, low ports, or hostnames other than browser-generated `.local` mDNS names) and capped at 12, and an unsafe data-channel configuration is refused.
   - Flooding is capped: the queue of messages that arrive before you verify, the on-screen message list, and the message rate.
   - Error messages are fixed text, never echoes of what the other side sent. Bidirectional-text override characters are removed from displayed messages.
   - The message box turns off spellcheck and autocorrect, so a browser's cloud spellcheck is not sent your drafts.

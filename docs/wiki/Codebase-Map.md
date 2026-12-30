@@ -7,7 +7,7 @@
 | Key agreement, verification code | `app.js` (ECDH and HKDF functions) |
 | Message encryption, ratchet, padding, framing | `app.js` (ratchet, pad and frame functions, `MAX_FRAME`) |
 | Session expiry and the timer | `app.js` (expiry handling, `S.expiresAt`) |
-| Styling, light and dark mode | `style.css` |
+| Styling (dark theme) | `style.css` |
 | GitHub Pages | `.nojekyll` |
 
 There is no build step and no automated test suite in the repository.
